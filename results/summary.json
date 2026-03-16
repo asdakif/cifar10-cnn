@@ -1,0 +1,6 @@
+{
+  "test_accuracy": 90.81,
+  "test_loss": 0.3544,
+  "best_val_accuracy": 91.2,
+  "best_val_epoch": 44
+}
